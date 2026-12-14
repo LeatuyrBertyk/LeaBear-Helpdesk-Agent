@@ -1,0 +1,17 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables (chứa API key)
+.env
+.env.*
+
+# OS / Editor
+.DS_Store
+Icon?
