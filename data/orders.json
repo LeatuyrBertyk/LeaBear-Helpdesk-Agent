@@ -1,0 +1,68 @@
+{
+  "LB1024": {
+    "order_id": "LB1024",
+    "customer_name": "Nguyễn Minh Anh",
+    "phone": "0901234567",
+    "items": [
+      {
+        "sku": "LB-AP-40",
+        "product_name": "LeaBear Air Pro",
+        "color": "Trắng / Xanh dương",
+        "size": "EU 40",
+        "quantity": 1,
+        "price_vnd": 2490000
+      }
+    ],
+    "total_vnd": 2490000,
+    "status": "Đang giao hàng",
+    "carrier": "Giao Hàng Nhanh",
+    "tracking_code": "GHN8841024",
+    "current_location": "Kho trung chuyển Quận 10, TP.HCM",
+    "ordered_date": "2026-12-11",
+    "estimated_delivery": "2026-12-15"
+  },
+  "LB1025": {
+    "order_id": "LB1025",
+    "customer_name": "Trần Quốc Bảo",
+    "phone": "0912345678",
+    "items": [
+      {
+        "sku": "LB-TG-41",
+        "product_name": "LeaBear Trail Grip",
+        "color": "Đen / Cam",
+        "size": "EU 41",
+        "quantity": 1,
+        "price_vnd": 2890000
+      }
+    ],
+    "total_vnd": 2890000,
+    "status": "Đã giao hàng",
+    "carrier": "Viettel Post",
+    "tracking_code": "VTP5511025",
+    "current_location": "Đã giao tới người nhận tại Quận 7, TP.HCM",
+    "ordered_date": "2026-12-05",
+    "delivered_date": "2026-12-08"
+  },
+  "LB1026": {
+    "order_id": "LB1026",
+    "customer_name": "Lê Thu Hà",
+    "phone": "0987654321",
+    "items": [
+      {
+        "sku": "LB-AP-39",
+        "product_name": "LeaBear Air Pro",
+        "color": "Trắng / Xanh dương",
+        "size": "EU 39",
+        "quantity": 1,
+        "price_vnd": 2490000
+      }
+    ],
+    "total_vnd": 2490000,
+    "status": "Đã giao hàng",
+    "carrier": "Giao Hàng Tiết Kiệm",
+    "tracking_code": "GHTK3321026",
+    "current_location": "Đã giao tới người nhận tại TP. Thủ Đức",
+    "ordered_date": "2026-12-10",
+    "delivered_date": "2026-12-12"
+  }
+}

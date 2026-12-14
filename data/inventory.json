@@ -1,0 +1,60 @@
+[
+  {
+    "sku": "LB-AP",
+    "name": "LeaBear Air Pro",
+    "category": "Giày chạy bộ",
+    "color": "Trắng / Xanh dương",
+    "price_vnd": 2490000,
+    "warehouse": "Kho TP.HCM",
+    "stock_by_size": {
+      "EU 38": 4,
+      "EU 39": 0,
+      "EU 40": 6,
+      "EU 41": 5,
+      "EU 42": 3,
+      "EU 43": 2
+    }
+  },
+  {
+    "sku": "LB-TG",
+    "name": "LeaBear Trail Grip",
+    "category": "Giày chạy trail",
+    "color": "Đen / Cam",
+    "price_vnd": 2890000,
+    "warehouse": "Kho TP.HCM",
+    "stock_by_size": {
+      "EU 39": 3,
+      "EU 40": 2,
+      "EU 41": 4,
+      "EU 42": 1,
+      "EU 43": 0
+    }
+  },
+  {
+    "sku": "LB-CP",
+    "name": "LeaBear Carbon Pace",
+    "category": "Giày chạy bộ marathon",
+    "color": "Xanh neon / Đen",
+    "price_vnd": 3590000,
+    "warehouse": "Kho Hà Nội",
+    "stock_by_size": {
+      "EU 39": 2,
+      "EU 40": 3,
+      "EU 41": 2,
+      "EU 42": 0
+    }
+  },
+  {
+    "sku": "LB-SOCK",
+    "name": "Vớ chạy bộ LeaBear Pro",
+    "category": "Phụ kiện chạy bộ",
+    "color": "Trắng",
+    "price_vnd": 180000,
+    "warehouse": "Kho TP.HCM",
+    "stock_by_size": {
+      "S": 12,
+      "M": 18,
+      "L": 10
+    }
+  }
+]
