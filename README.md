@@ -19,10 +19,24 @@
 ```bash
 pip install -r requirements.txt
 export FITAI_API_KEY="<your-api-key>"
-python -m src.run
+python -m src.run                  # chạy với model thật Qwen-27B qua FIT-AI API
 ```
 
-3 câu hỏi chạy thử nghiệm:
+Bước trên đã thực hiện chạy với model thật Qwen-27B qua FIT-AI-API; ngoài ra, ta có thể chạy với hai chế độ khác:
+
+```bash
+python -m src.run --offline        # chạy ngoại tuyến với model giả lập
+```
+
+hoặc
+
+```
+python -m src.run --budget 5       # chỉnh ngân sách bước tối đa
+````
+
+### 3 câu hỏi chạy thử nghiệm
+
+Các câu hỏi được định nghĩa trong `src/run.py`, và ba câu hỏi mà tôi đã hỏi để thử nghiệm model:
 
 - Câu hỏi 1 (Tra cứu đơn hàng có mã đơn + SĐT): _Chào shop, kiểm tra giúp mình đơn LB1024 giao tới đâu rồi nhé? SĐT mình là 0901234567._
 - Câu hỏi 2 (Tra cứu tồn kho sản phẩm theo mẫu và size): _Giày LeaBear Air Pro size EU 40 còn hàng không shop? Giá bao nhiêu và nếu size EU 39 thì còn không?_
