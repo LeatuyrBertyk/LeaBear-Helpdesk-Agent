@@ -1,7 +1,7 @@
 """Chạy Lab - LeaBear Helpdesk Agent.
 
 Cách chạy:
-    export FITAI_API_KEY="<your-api-key>"
+    cp .env.example .env               # sao chép và điền FITAI_API_KEY vào .env
     python -m src.run                  # chạy với model thật Qwen-27B qua FIT-AI API
     python -m src.run --offline        # chạy ngoại tuyến với model giả lập
     python -m src.run --budget 5       # chỉnh ngân sách bước tối đa

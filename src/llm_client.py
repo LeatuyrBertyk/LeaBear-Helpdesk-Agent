@@ -1,7 +1,8 @@
 """Wrapper gọn nhẹ gọi LLM dùng chung cho Helpdesk Agent.
 
-Mặc định dùng model thật Qwen-27B qua FIT-AI API:
-    export FITAI_API_KEY="<your-api-key>"
+Mặc định dùng model thật Qwen-27B qua FIT-AI API.
+Sao chép file mẫu `.env.example` thành `.env` rồi điền `FITAI_API_KEY` của bạn:
+    cp .env.example .env
 
 Có thể chạy ngoại tuyến (offline) với model giả lập bằng cờ `--offline` hoặc `DEMO_OFFLINE=1`.
 Mỗi lần gọi `chat()` đều trả về cùng một cấu trúc:
@@ -41,6 +42,12 @@ def set_real(enabled: bool):
 
 def _client():
     from openai import OpenAI
+
+    key = os.environ.get("FITAI_API_KEY", "").strip()
+    if not key or key == "your-fitai-api-key-here":
+        raise RuntimeError(
+            "Chưa cấu hình FITAI_API_KEY. Hãy chạy `cp .env.example .env` rồi điền API key của bạn vào file `.env`."
+        )
 
     return OpenAI(
         base_url=BASE_URL,
