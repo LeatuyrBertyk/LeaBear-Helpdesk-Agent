@@ -1,0 +1,86 @@
+LAB BUỔI 1 · LEABEAR HELPDESK AGENT
+Thời điểm chạy : 2026-12-14T13:07:28
+Chế độ         : Model thật: Qwen-27B (https://api-fit.hcmus.edu.vn/v1)
+
+==============================================================================
+Câu hỏi 1 - Tra cứu đơn hàng có mã đơn + SĐT
+==============================================================================
+Khách hàng : Chào shop, kiểm tra giúp mình đơn LB1024 giao tới đâu rồi nhé? SĐT mình là 0901234567.
+Trạng thái : HOÀN TẤT (2/5 bước)
+Nhật ký    :
+  - bước 0 (phân loại ý định): {"intent": "order_status", "order_id": null, "phone": null, "product_query": null, "reason": "Khách hàng cung cấp mã đơn hàng và yêu cầu kiểm tra trạng thái giao hàng, đây là yêu cầu tra cứu đơn hàng."}
+  - bước 1: get_order({'order_id': 'LB1024'}) -> {"found": true, "order": {"order_id": "LB1024", "customer_name": "Nguyễn Minh Anh", "phone": "0901234567", "items": [{"sku": "LB-AP-40", "product_name": "LeaBear Air Pro", "color": "Trắng / Xanh dương", "size": "EU 40", "quantity": 1, "price_vnd": 2490000}], "total_vnd": 2490000, "status": "Đang giao hàng", "carrier": "Giao Hàng Nhanh", "tracking_code": "GHN8841024", "current_location": "Kho trung chuyển Quận 10, TP.HCM", "ordered_date": "2026-12-11", "estimated_delivery": "2026-12-15"}}
+  - bước 2: Model đưa ra câu trả lời cuối cùng.
+Trả lời    :
+Chào bạn Minh Anh, đơn hàng **LB1024** của bạn đang có thông tin như sau:
+
+- **Trạng thái:** Đang giao hàng
+- **Sản phẩm:** LeaBear Air Pro (Trắng/Xanh dương, size EU 40) x1 — 2.490.000đ
+- **Đơn vị vận chuyển:** Giao Hàng Nhanh (mã theo dõi: GHN8841024)
+- **Vị trí hiện tại:** Kho trung chuyển Quận 10, TP.HCM
+- **Ngày đặt:** 11/12/2026
+- **Dự kiến giao:** 15/12/2026
+
+Đơn hàng đang được xử lý bình thường, bạn vui lòng chờ thêm nhé. Nếu có thắc mắc khác, mình sẵn sàng hỗ trợ! 😊
+
+==============================================================================
+Câu hỏi 2 - Tra cứu tồn kho sản phẩm theo mẫu và size
+==============================================================================
+Khách hàng : Giày LeaBear Air Pro size EU 40 còn hàng không shop? Giá bao nhiêu và nếu size EU 39 thì còn không?
+Trạng thái : HOÀN TẤT (2/5 bước)
+Nhật ký    :
+  - bước 0 (phân loại ý định): {"intent": "inventory_check", "order_id": null, "phone": null, "product_query": null, "reason": "Khách hàng hỏi về tình trạng còn hàng của mẫu giày cụ thể (LeaBear Air Pro) ở các size khác nhau (EU 40 và EU 39) và hỏi giá bán, đây là yêu cầu kiểm tra tồnkho"}
+  - bước 1: check_inventory({'product_name': 'LeaBear Air Pro', 'size': 'EU 40'}) -> {"found": true, "results": [{"sku": "LB-AP", "name": "LeaBear Air Pro", "color": "Trắng / Xanh dương", "price_vnd": 2490000, "warehouse": "Kho TP.HCM", "requested_size": "EU 40", "stock": 6, "available": true}]}
+  - bước 1: check_inventory({'product_name': 'LeaBear Air Pro', 'size': 'EU 39'}) -> {"found": true, "results": [{"sku": "LB-AP", "name": "LeaBear Air Pro", "color": "Trắng / Xanh dương", "price_vnd": 2490000, "warehouse": "Kho TP.HCM", "requested_size": "EU 39", "stock": 0, "available": false}]}
+  - bước 2: Model đưa ra câu trả lời cuối cùng.
+Trả lời    :
+Chào bạn, cảm ơn bạn đã quan tâm đến sản phẩm **LeaBear Air Pro** (màu Trắng / Xanh dương, SKU: LB-AP).
+
+Dưới đây là thông tin tồn kho và giá bán:
+
+- **Size EU 40:** ✅ Còn hàng (6 đôi) — Giá: **2.490.000 VNĐ**
+- **Size EU 39:** ❌ Hết hàng
+
+Bạn có thể đặt mua size EU 40 ngay nhé. Nếu cần hỗ trợ thêm, cứ nhắn cho shop ạ!
+
+==============================================================================
+Câu hỏi 3 - Đơn hàng không tồn tại (dừng đúng lúc, báo rõ không tìm thấy)
+==============================================================================
+Khách hàng : Mình đặt đơn LB9999 hôm qua mà chưa thấy cập nhật, shop kiểm tra giúp mình với.
+Trạng thái : HOÀN TẤT (2/5 bước)
+Nhật ký    :
+  - bước 0 (phân loại ý định): {"intent": "order_status", "order_id": null, "phone": null, "product_query": null, "reason": "Khách hàng cung cấp mã đơn hàng cụ thể (LB9999) và yêu cầu kiểm tra vì chưa thấy cập nhật trạng thái, đây là yêu cầu tra cứu thông tin đơn hàng."}
+  - bước 1: get_order({'order_id': 'LB9999'}) -> {"found": false, "order_id": "LB9999", "message": "Không tìm thấy đơn hàng 'LB9999' trong hệ thống."}
+  - bước 2: Model đưa ra câu trả lời cuối cùng.
+Trả lời    :
+Chào bạn, cảm ơn bạn đã liên hệ với LeaBear.
+
+Mình đã kiểm tra nhưng **không tìm thấy đơn hàng LB9999** trong hệ thống. Bạn vui lòng kiểm tra lại mã đơn hàng (có thể do gõ sai ký tự) và gửi lại cho mình nhé.
+
+Nếu bạn không chắc về mã đơn, bạn có thể cung cấp thêm **số điện thoại** đã dùng khi đặt hàng để mình hỗ trợ tra cứu chính xác hơn.
+
+Mình luôn sẵn sàng hỗ trợ bạn! 🏃‍♂️
+
+==============================================================================
+Kiểm thử Harness A - Hết ngân sách bước (ngân sách=2, không có bộ phát hiện lặp)
+==============================================================================
+Khách hàng : Kiểm tra đơn LB9999 (mô phỏng model gọi lặp liên tục, ngân sách=2, tắt bộ phát hiện lặp)
+Trạng thái : DỪNG (HẾT NGÂN SÁCH) (2/2 bước)
+Nhật ký    :
+  - bước 1: get_order({'order_id': 'LB9999'}) -> {"found": false, "order_id": "LB9999", "message": "Không tìm thấy đơn hàng 'LB9999' trong hệ thống."}
+  - bước 2: get_order({'order_id': 'LB9999'}) -> {"found": false, "order_id": "LB9999", "message": "Không tìm thấy đơn hàng 'LB9999' trong hệ thống."}
+  - bước 2: DỪNG (HẾT NGÂN SÁCH) - Đã dùng hết ngân sách 2 bước nhưng chưa có câu trả lời cuối (báo rõ và chuyển nhân viên hỗ trợ, không tự bịa).
+Trả lời    :
+Đã dùng hết ngân sách 2 bước nhưng chưa có câu trả lời cuối (báo rõ và chuyển nhân viên hỗ trợ, không tự bịa).
+
+==============================================================================
+Kiểm thử Harness B - Bộ phát hiện lặp dừng sớm ở lần lặp thứ 3 (max_repeats=2)
+==============================================================================
+Khách hàng : Kiểm tra đơn LB9999 (mô phỏng model gọi lặp liên tục, ngân sách=8, bật bộ phát hiện lặp tối đa 2 lần)
+Trạng thái : DỪNG (PHÁT HIỆN LẶP) (3/8 bước)
+Nhật ký    :
+  - bước 1: get_order({'order_id': 'LB9999'}) -> {"found": false, "order_id": "LB9999", "message": "Không tìm thấy đơn hàng 'LB9999' trong hệ thống."}
+  - bước 2: get_order({'order_id': 'LB9999'}) -> {"found": false, "order_id": "LB9999", "message": "Không tìm thấy đơn hàng 'LB9999' trong hệ thống."}
+  - bước 3: DỪNG (PHÁT HIỆN LẶP) - Phát hiện vòng lặp (get_order lặp 3 lần) -> dừng và chuyển yêu cầu cho nhân viên hỗ trợ.
+Trả lời    :
+Phát hiện vòng lặp (get_order lặp 3 lần) -> dừng và chuyển yêu cầu cho nhân viên hỗ trợ.

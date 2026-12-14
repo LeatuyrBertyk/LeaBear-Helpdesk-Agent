@@ -22,4 +22,10 @@ export FITAI_API_KEY="<your-api-key>"
 python -m src.run
 ```
 
+3 câu hỏi chạy thử nghiệm:
+
+- Câu hỏi 1 (Tra cứu đơn hàng có mã đơn + SĐT): _Chào shop, kiểm tra giúp mình đơn LB1024 giao tới đâu rồi nhé? SĐT mình là 0901234567._
+- Câu hỏi 2 (Tra cứu tồn kho sản phẩm theo mẫu và size): _Giày LeaBear Air Pro size EU 40 còn hàng không shop? Giá bao nhiêu và nếu size EU 39 thì còn không?_
+- Câu hỏi 3 (Đơn hàng không tồn tại (dừng đúng lúc, báo rõ không tìm thấy)): _Mình đặt đơn LB9999 hôm qua mà chưa thấy cập nhật, shop kiểm tra giúp mình với._
+
 Log và trace của lần chạy sẽ được lưu tại `runs/buoi1.txt`.
