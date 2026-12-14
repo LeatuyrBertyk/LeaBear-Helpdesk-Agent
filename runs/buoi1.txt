@@ -1,5 +1,5 @@
-LAB BUỔI 1 · LEABEAR HELPDESK AGENT
-Thời điểm chạy : 2026-12-14T13:07:28
+LEABEAR HELPDESK AGENT
+Thời điểm chạy : 2026-12-14T13:24:18
 Chế độ         : Model thật: Qwen-27B (https://api-fit.hcmus.edu.vn/v1)
 
 ==============================================================================
@@ -15,13 +15,14 @@ Trả lời    :
 Chào bạn Minh Anh, đơn hàng **LB1024** của bạn đang có thông tin như sau:
 
 - **Trạng thái:** Đang giao hàng
-- **Sản phẩm:** LeaBear Air Pro (Trắng/Xanh dương, size EU 40) x1 — 2.490.000đ
-- **Đơn vị vận chuyển:** Giao Hàng Nhanh (mã theo dõi: GHN8841024)
+- **Sản phẩm:** LeaBear Air Pro (Trắng/Xanh dương, size EU 40) x1
+- **Đơn vị vận chuyển:** Giao Hàng Nhanh
+- **Mã vận đơn:** GHN8841024
 - **Vị trí hiện tại:** Kho trung chuyển Quận 10, TP.HCM
-- **Ngày đặt:** 11/12/2026
+- **Ngày đặt hàng:** 11/12/2026
 - **Dự kiến giao:** 15/12/2026
 
-Đơn hàng đang được xử lý bình thường, bạn vui lòng chờ thêm nhé. Nếu có thắc mắc khác, mình sẵn sàng hỗ trợ! 😊
+Đơn hàng đang được xử lý bình thường, bạn vui lòng chờ thêm nhé. Nếu có thắc mắc khác, mình sẵn sàng hỗ trợ!
 
 ==============================================================================
 Câu hỏi 2 - Tra cứu tồn kho sản phẩm theo mẫu và size
@@ -38,10 +39,12 @@ Chào bạn, cảm ơn bạn đã quan tâm đến sản phẩm **LeaBear Air Pr
 
 Dưới đây là thông tin tồn kho và giá bán:
 
-- **Size EU 40:** ✅ Còn hàng (6 đôi) — Giá: **2.490.000 VNĐ**
+- **Size EU 40:** ✅ Còn hàng (6 đôi) – Giá: **2.490.000 VNĐ**
 - **Size EU 39:** ❌ Hết hàng
 
-Bạn có thể đặt mua size EU 40 ngay nhé. Nếu cần hỗ trợ thêm, cứ nhắn cho shop ạ!
+Bạn có thể đặt mua size EU 40 ngay nếu cần. Nếu bạn quan tâm đến size EU 39, shop sẽ thông báo khi có hàng về lại.
+
+Cần hỗ trợ thêm gì không ạ?
 
 ==============================================================================
 Câu hỏi 3 - Đơn hàng không tồn tại (dừng đúng lúc, báo rõ không tìm thấy)
