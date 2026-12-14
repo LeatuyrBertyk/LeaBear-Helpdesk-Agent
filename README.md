@@ -30,6 +30,7 @@ LeaBear-Helpdesk-Agent/
 │   ├── tools.py            # 2 tool đọc dữ liệu giả JSON: get_order và check_inventory
 │   ├── agent.py            # Vòng lặp Agent có ngân sách bước và bộ phát hiện lặp
 │   └── run.py              # Script chạy 3 câu hỏi mẫu, kiểm thử Harness và lưu log
+├── .env.example            # File mẫu biến môi trường (sao chép thành .env và điền FITAI_API_KEY)
 ├── .gitignore              # Bỏ qua __pycache__, *.pyc, .env và môi trường ảo
 ├── README.md               # Tài liệu mô tả dự án và hướng dẫn sử dụng
 └── requirements.txt        # Các thư viện phụ thuộc (openai, pydantic)
@@ -37,9 +38,21 @@ LeaBear-Helpdesk-Agent/
 
 ## Cài đặt và chạy thử
 
+1. Cài đặt các thư viện cần thiết:
+
 ```bash
 pip install -r requirements.txt
-export FITAI_API_KEY="<your-api-key>"
+```
+
+2. Sao chép file cấu hình mẫu `.env.example` thành `.env` rồi điền `FITAI_API_KEY` của bạn vào file `.env`:
+
+```bash
+cp .env.example .env
+```
+
+3. Chạy chương trình:
+
+```bash
 python -m src.run                  # chạy với model thật Qwen-27B qua FIT-AI API
 ```
 
