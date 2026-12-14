@@ -14,6 +14,27 @@
 | 4   | Báo lỗi sản phẩm, giao thiếu, giao trễ và tạo phiếu hỗ trợ | _Đơn LB1025 bị bung keo đế, tạo ticket bảo hành giúp mình_ |
 | 5   | Hỏi chính sách đổi trả, bảo hành, phí ship, giờ mở cửa     | _Shop hỗ trợ đổi size trong vòng bao nhiêu ngày?_          |
 
+## Cấu trúc thư mục
+
+```text
+LeaBear-Helpdesk-Agent/
+├── data/
+│   ├── inventory.json      # Dữ liệu giả lập tồn kho sản phẩm theo mẫu và size
+│   └── orders.json         # Dữ liệu giả lập đơn hàng (LB1024, LB1025, LB1026)
+├── runs/
+│   └── buoi1.txt           # Nhật ký (log/trace) và câu trả lời sau khi chạy thử nghiệm
+├── src/
+│   ├── __init__.py         # Khai báo package src
+│   ├── llm_client.py       # Wrapper gọi FIT-AI API (Qwen-27B) và hỗ trợ chế độ offline
+│   ├── schemas.py          # Schema Pydantic phân loại ý định (intent, order_id, phone, ...)
+│   ├── tools.py            # 2 tool đọc dữ liệu giả JSON: get_order và check_inventory
+│   ├── agent.py            # Vòng lặp Agent có ngân sách bước và bộ phát hiện lặp
+│   └── run.py              # Script chạy 3 câu hỏi mẫu, kiểm thử Harness và lưu log
+├── .gitignore              # Bỏ qua __pycache__, *.pyc, .env và môi trường ảo
+├── README.md               # Tài liệu mô tả dự án và hướng dẫn sử dụng
+└── requirements.txt        # Các thư viện phụ thuộc (openai, pydantic)
+```
+
 ## Cài đặt và chạy thử
 
 ```bash
@@ -22,7 +43,7 @@ export FITAI_API_KEY="<your-api-key>"
 python -m src.run                  # chạy với model thật Qwen-27B qua FIT-AI API
 ```
 
-Bước trên đã thực hiện chạy với model thật Qwen-27B qua FIT-AI-API; ngoài ra, ta có thể chạy với hai chế độ khác:
+Bước trên đã thực hiện chạy với model thật Qwen-27B qua `FIT-AI API`; ngoài ra, ta có thể chạy với hai chế độ khác:
 
 ```bash
 python -m src.run --offline        # chạy ngoại tuyến với model giả lập
@@ -30,9 +51,9 @@ python -m src.run --offline        # chạy ngoại tuyến với model giả l�
 
 hoặc
 
-```
+```bash
 python -m src.run --budget 5       # chỉnh ngân sách bước tối đa
-````
+```
 
 ### 3 câu hỏi chạy thử nghiệm
 
